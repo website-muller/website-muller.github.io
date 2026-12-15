@@ -138,7 +138,7 @@ Object.assign(window.SITE, {
  ],
  "services": [
   {
-   "id": "vidange",
+   "id": "revision",
    "t": "Révision et vidange",
    "d": "Entretien périodique, filtres, niveaux et contrôle complet du véhicule.",
    "p": "Devis gratuit",
