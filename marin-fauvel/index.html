@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Marin Fauvel, folk, blues et country</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#11140f;--ink:#f1e9db;--ac:#c9363d;--disp:'DM Serif Display',Georgia,serif;--dw:400;--hpos:52% 12%;--apos:50% 10%;--qpos:8% 35%;--mute:color-mix(in srgb,var(--ink) 64%,var(--bg));--line:color-mix(in srgb,var(--ink) 14%,transparent)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,system-ui,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:var(--disp);font-weight:var(--dw);line-height:1.04;margin:0}
+h2{font-size:clamp(36px,5vw,64px)}
+.w{max-width:1240px;margin:0 auto;padding:0 max(5vw,16px)}
+.band{padding-block:clamp(72px,11vw,160px)}
+.k{color:var(--ac);font-size:14px;font-weight:500;margin:0 0 16px}
+.lede{color:var(--mute);font-size:17px;max-width:60ch}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 26px;border:1px solid var(--ink);color:var(--ink);text-decoration:none;font:500 15px Inter,sans-serif;background:none;cursor:pointer;transition:background .3s,color .3s}
+.btn:hover{background:var(--ink);color:var(--bg)}
+.btn.ac{background:var(--ac);border-color:var(--ac);color:#fff}
+.btn.ac:hover{filter:brightness(1.12)}
+:focus-visible{outline:2px solid var(--ac);outline-offset:3px}
+/* grain over every photo, hides compression */
+.gr{position:relative;overflow:hidden}
+.gr::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.16;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+
+header{position:fixed;inset:0 0 auto;z-index:20;transition:background .4s}
+header.s{background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(10px)}
+header .w{display:flex;align-items:center;gap:28px;height:72px}
+.logo{font-family:var(--disp);font-weight:var(--dw);font-size:26px;text-decoration:none;margin-right:auto;white-space:nowrap}
+nav{display:flex;gap:26px;font-size:14px}
+nav a{text-decoration:none;color:var(--mute)}nav a:hover{color:var(--ink)}
+header .btn{min-height:42px;padding:0 18px;white-space:nowrap}
+@media(max-width:900px){nav{display:none}}
+@media(max-width:440px){.logo{font-size:20px}header .btn{padding:0 12px;font-size:14px}}
+
+/* hero: blurred ambient copy fills the screen, the sharp photo sits on the right and fades out */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden;background:var(--bg)}
+.amb{position:absolute;inset:-8%;background:center/cover no-repeat;filter:blur(48px) saturate(1.2) brightness(.45);transform:scale(1.1)}
+.shot{position:absolute;top:0;right:0;bottom:0;width:min(62vw,900px);-webkit-mask-image:linear-gradient(90deg,transparent,#000 32%),linear-gradient(0deg,transparent,#000 30%);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent,#000 32%),linear-gradient(0deg,transparent,#000 30%);mask-composite:intersect}
+.shot img{width:100%;height:100%;object-fit:cover;object-position:var(--hpos);transform-origin:var(--hpos);animation:kb 22s ease-out both}
+@keyframes kb{from{transform:scale(1.14)}to{transform:scale(1.02)}}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(120% 90% at 70% 40%,transparent 40%,rgba(0,0,0,.55)),linear-gradient(180deg,transparent 60%,var(--bg));pointer-events:none}
+.hero .w{position:relative;z-index:2;width:100%;padding-top:140px;padding-bottom:clamp(40px,9vh,104px)}
+.hero .k{color:var(--mute)}
+.hero h1{font-size:clamp(54px,9.5vw,136px);max-width:9ch;text-shadow:0 4px 40px rgba(0,0,0,.4)}
+.hero p.lede{color:color-mix(in srgb,var(--ink) 85%,transparent);margin:26px 0 36px;max-width:44ch;font-size:18px}
+.row{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.strip{display:flex;flex-wrap:wrap;gap:14px 44px;margin-top:56px;padding-top:24px;border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
+.strip b{display:block;font-family:var(--disp);font-weight:var(--dw);color:var(--ink);font-size:34px;line-height:1.1}
+@media(max-width:760px){.shot{width:100%;bottom:auto;height:58svh;-webkit-mask-image:linear-gradient(0deg,transparent 4%,#000 45%);mask-image:linear-gradient(0deg,transparent 4%,#000 45%)}.hero:not(.full) .w{padding-top:52svh}.hero h1{max-width:none}}
+
+.hero.full .bgm{position:absolute;inset:0}
+.hero.full .bgm video,.hero.full .bgm img{width:100%;height:100%;object-fit:cover;object-position:var(--hpos)}
+.hero.full .bgm img{transform-origin:var(--hpos);animation:kb 22s ease-out both}
+.hero.full::after{background:linear-gradient(90deg,rgba(0,0,0,.78),rgba(0,0,0,.35) 50%,rgba(0,0,0,.05) 80%),linear-gradient(180deg,rgba(0,0,0,.45),transparent 25%,transparent 55%,var(--bg))}
+/* statement */
+.st{font-family:var(--disp);font-weight:var(--dw);font-size:clamp(28px,3.6vw,48px);line-height:1.18;max-width:24ch}
+.st em{color:var(--ac);font-style:italic}
+.ab{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:center;margin-top:clamp(56px,8vw,112px)}
+.ab .gr{aspect-ratio:4/5;max-height:640px}
+.ab img{width:100%;height:100%;object-fit:cover;object-position:var(--apos);filter:contrast(1.05) saturate(.95)}
+.ab p{color:var(--mute);margin:0 0 18px;max-width:56ch}
+@media(max-width:780px){.ab{grid-template-columns:1fr}}
+
+/* events */
+.ev{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px;margin-top:56px}
+.ev div{border-top:1px solid var(--ac);padding-top:22px}
+.ev h3{font-size:26px;line-height:1.12;margin-bottom:10px}
+.ev p{margin:0;color:var(--mute);font-size:15px}
+@media(max-width:900px){.ev{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.ev{grid-template-columns:1fr}}
+
+/* full-screen quote */
+.quote{position:relative;min-height:92svh;display:flex;align-items:center;overflow:hidden}
+.quote .bg{position:absolute;inset:-10% 0;background:var(--qpos,center)/cover no-repeat;filter:blur(3px) brightness(.38) saturate(1.1);will-change:transform}
+.quote .w{position:relative;z-index:2}
+.quote p{font-family:var(--disp);font-weight:var(--dw);font-size:clamp(34px,5.2vw,76px);line-height:1.08;max-width:18ch;margin:0 0 28px;font-style:italic}
+.quote cite{font-style:normal;color:var(--mute)}
+
+/* formules */
+.list{border-top:1px solid var(--line);margin-top:48px}
+.li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr) auto;gap:28px;padding:34px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.li h3{font-size:clamp(28px,3vw,38px)}.li small{display:block;color:var(--mute);font:14px Inter,sans-serif;margin-top:8px}
+.li p{margin:0;color:var(--mute)}
+.li span{font-family:var(--disp);font-size:34px;color:var(--ac);white-space:nowrap}.li span i{display:block;font:normal 13px Inter,sans-serif;color:var(--mute)}
+@media(max-width:720px){.li{grid-template-columns:1fr;gap:8px}}
+
+/* repertoire */
+.rp{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:40px;margin-top:56px}
+.rp h3{font-size:30px;margin-bottom:12px}.rp p{margin:0;color:var(--mute)}
+
+/* gallery */
+.gh{display:flex;align-items:end;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.gh div{display:flex;gap:10px}
+.gh button{width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--ink);font-size:20px;cursor:pointer}
+.gh button:hover{border-color:var(--ink)}
+.gal{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:40px;padding:0 max(5vw,16px) 12px;scrollbar-width:none}
+.gal::-webkit-scrollbar{display:none}
+.gal figure{flex:none;margin:0;scroll-snap-align:center;height:min(62vh,480px)}
+.gal img{height:100%;width:auto;max-width:86vw;object-fit:cover}
+@media(max-width:760px){.gal figure{height:auto}.gal img{height:auto;width:86vw;aspect-ratio:4/3}}
+
+/* videos */
+.vi{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:48px}
+.vi a{display:block;aspect-ratio:16/10;text-decoration:none;color:#fff}
+.vi img{width:100%;height:100%;object-fit:cover;filter:brightness(.5) blur(1px);transition:filter .4s,transform .6s}
+.vi a:hover img{filter:brightness(.7);transform:scale(1.04)}
+.vi span{position:absolute;inset:auto 20px 18px;z-index:2;display:flex;align-items:center;gap:14px;font-weight:500}
+.vi i{flex:none;width:52px;height:52px;border-radius:50%;border:1px solid #fff;display:grid;place-items:center;font-style:normal}
+
+/* reviews */
+.score{display:flex;align-items:baseline;gap:16px;flex-wrap:wrap;color:var(--mute)}
+.score b{font-family:var(--disp);font-weight:var(--dw);font-size:72px;color:var(--ink);line-height:1}
+.rv{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:40px;margin-top:56px}
+.rv blockquote{margin:0;border-left:1px solid var(--ac);padding-left:24px}
+.rv p{font-family:var(--disp);font-size:24px;line-height:1.3;margin:0 0 16px}
+.rv cite{font-style:normal;font-size:14px;color:var(--mute)}
+
+/* faq + contact */
+.fq{max-width:860px;margin-top:40px}
+.fq details{border-bottom:1px solid var(--line);padding:22px 0}
+.fq summary{cursor:pointer;font-size:19px;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.fq summary::after{content:"+";color:var(--ac);font-size:24px;line-height:1}
+.fq details[open] summary::after{content:"–"}
+.fq p{margin:12px 0 0;color:var(--mute)}
+.ct{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,6vw,96px)}
+.ct ul{list-style:none;padding:0;margin:32px 0 0}.ct li{padding:14px 0;border-bottom:1px solid var(--line)}
+.ct li small{display:block;color:var(--mute);font-size:13px}
+form{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+form label{display:grid;gap:8px;font-size:13px;color:var(--mute)}
+form .f{grid-column:1/-1}
+input,select,textarea{font:16px Inter,sans-serif;padding:12px 0;border:0;border-bottom:1px solid var(--line);background:transparent;color:var(--ink);min-height:46px;border-radius:0}
+select option{background:var(--bg)}
+textarea{min-height:110px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:none;border-bottom-color:var(--ac)}
+#ok{grid-column:1/-1;margin:0;color:var(--ac)}
+@media(max-width:780px){.ct{grid-template-columns:1fr}form{grid-template-columns:1fr}}
+footer{border-top:1px solid var(--line);padding:36px 0;font-size:13px;color:var(--mute)}
+footer .w{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between}
+footer b{font-family:var(--disp);font-weight:var(--dw);font-size:22px;color:var(--ink)}
+
+/* reveal on scroll */
+.rv-in{opacity:0;transform:translateY(28px);transition:opacity 1s ease,transform 1s ease}
+.rv-in.on{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.shot img,.hero.full .bgm img{animation:none}.rv-in{opacity:1;transform:none;transition:none}.quote .bg{transform:none!important}}
+</style>
+</head>
+<body>
+<header id="hd"><div class="w"><a class="logo" href="#top">Marin Fauvel</a><nav><a href="#apropos">À propos</a><a href="#formules">Formules</a><a href="#repertoire">Répertoire</a><a href="#galerie">Galerie</a><a href="#avis">Avis</a></nav><a class="btn ac" href="#contact">Réserver Marin</a></div></header>
+
+<section class="hero " id="top">
+ <div class="amb" style="background-image:url(img/hd-marin-wVlK22.jpg)"></div><div class="shot"><img src="img/hd-marin-wVlK22.jpg" alt="Marin Fauvel joue de la guitare près d&#x27;une fenêtre"></div>
+ <div class="w">
+  <p class="k">Folk · blues · country · Paris</p>
+  <h1>Marin Fauvel</h1>
+  <p class="lede">Guitare, banjo, harmonica et une voix forgée dans les pubs d'Écosse : les standards anglo-saxons des années 30 à nos jours, et ses propres chansons.</p>
+  <div class="row"><a class="btn ac" href="#contact">Réserver Marin</a><a class="btn" href="#videos">▶ Écouter</a></div>
+  <div class="strip" id="facts"></div>
+ </div>
+</section>
+
+<section class="band" id="apropos"><div class="w">
+ <p class="k rv-in">À propos</p>
+ <p class="st rv-in">Une guitare rouge, un banjo, un harmonica et <em>les standards folk, blues et country</em>, des années 30 à nos jours.</p>
+ <div class="ab">
+  <div class="gr rv-in"><img src="img/hd-marin-ElTO74c.jpg" alt="Marin Fauvel assis avec sa guitare dans une cabane en bois"></div>
+  <div class="rv-in"><h2 style="margin-bottom:28px">Des pubs d'Écosse aux salles parisiennes</h2><div id="about"></div></div>
+ </div>
+</div></section>
+
+<section class="band" id="prestations" style="padding-top:0"><div class="w">
+ <p class="k rv-in">Prestations</p><h2 class="rv-in">Pour quels événements ?</h2>
+ <div class="ev" id="ev"></div>
+</div></section>
+
+<section class="quote">
+ <div class="bg" id="qbg" style="background-image:url(img/hd-marin-ElTO30.jpg)"></div>
+ <div class="w rv-in"><p>« Une voix qui s'accorde parfaitement avec son jeu musical. »</p><cite>Institution nationale des Invalides · déjeuner country</cite></div>
+</section>
+
+<section class="band" id="formules"><div class="w">
+ <p class="k rv-in">Formules</p><h2 class="rv-in">Du solo au trio</h2>
+ <p class="lede rv-in" style="margin-top:20px">Entièrement autonome en matériel pour moins de 100 personnes. Tarifs de départ.</p>
+ <div class="list" id="fo"></div>
+</div></section>
+
+<section class="band" id="repertoire" style="padding-top:0"><div class="w">
+ <p class="k rv-in">Répertoire</p><h2 class="rv-in">Les standards anglo-saxons, des années 30 à nos jours</h2>
+ <div class="rp" id="rp"></div>
+</div></section>
+
+<section class="band" id="galerie" style="padding-top:0">
+ <div class="w gh"><div style="display:block"><p class="k">Galerie</p><h2>Sur scène</h2></div><div><button id="gp" aria-label="Photo précédente">‹</button><button id="gn" aria-label="Photo suivante">›</button></div></div>
+ <div class="gal" id="gal" tabindex="0"></div>
+ <div class="w" id="videos" style="padding-top:clamp(72px,10vw,140px)"><p class="k">Vidéos</p><h2>À écouter</h2><div class="vi" id="vi"></div></div>
+</section>
+
+<section class="band" id="avis" style="padding-top:0"><div class="w">
+ <div class="score rv-in"><b>5,0</b><span>Note moyenne sur 17 avis clients</span></div>
+ <h2 class="rv-in" style="margin-top:16px">Ils m'ont fait confiance</h2>
+ <div class="rv" id="rv"></div>
+</div></section>
+
+<section class="band" id="faq" style="padding-top:0"><div class="w">
+ <p class="k">FAQ</p><h2>Questions fréquentes</h2>
+ <div class="fq" id="fq"></div>
+</div></section>
+
+<section class="band" id="contact" style="padding-top:0"><div class="w ct">
+ <div><p class="k">Contact</p><h2>Parlons de votre événement</h2><p class="lede" style="margin-top:20px">Dites-moi la date, le lieu et l'ambiance souhaitée. Je réponds en moins de 24 heures.</p><ul id="links"></ul></div>
+ <form id="f">
+  <label>Nom<input id="fn" required autocomplete="name"></label>
+  <label>E-mail<input id="fe" type="email" required autocomplete="email"></label>
+  <label>Type d'événement<select id="ft"><option>Mariage</option><option>Soirée privée</option><option>Événement d'entreprise</option><option>Bar ou concert</option><option>Autre</option></select></label>
+  <label>Date<input id="fd" type="date"></label>
+  <label class="f">Votre message<textarea id="fm" placeholder="Lieu, nombre d'invités, moments à animer…"></textarea></label>
+  <div class="f"><button class="btn ac" type="submit">Envoyer la demande</button></div>
+  <p id="ok" hidden>Merci ! Dans le vrai site, votre demande partirait directement par e-mail.</p>
+ </form>
+</div></section>
+
+<footer><div class="w"><b>Marin Fauvel</b><span>Folk, blues et country · Paris</span><span>Maquette de démonstration · photos issues du profil Linkaband de l'artiste</span></div></footer>
+
+<script>
+{
+const D={"facts": [["5,0/5", "17 avis clients"], ["18", "événements animés"], ["1 à 3", "musiciens"]], "about": ["Multi-instrumentiste et chanteur, je mêle reprises et chansons originales entre folk, country, blues, rock, soul et funk.", "J'ai vécu plusieurs années en Écosse, où j'ai appris le métier dans les pubs, les salles de concert et même dans la rue, dans la tradition anglo-saxonne du busking.", "De l'orchestre symphonique aux groupes de blues, j'ai joué dans beaucoup de formations. Mon nouvel album, The Tree, est sorti en octobre 2026."], "events": [["Mariages", "Un set acoustique chaleureux pour la cérémonie, le cocktail ou le dîner."], ["Soirées privées et anniversaires", "Un large répertoire et vos chansons préférées, pour mettre l'ambiance."], ["Entreprises et institutions", "Séminaires, déjeuners à thème, soirées : une prestation ponctuelle et adaptable."], ["Bars et concerts", "Reprises et compositions, en solo ou en groupe."]], "formules": [["Solo guitare/banjo et chant", "1 musicien · 1 h", "Set acoustique guitare-voix, avec banjo et harmonica selon l'ambiance.", "420 €", "à partir de"], ["Duo", "2 musiciens · 1 h", "Set acoustique en duo, avec une chanteuse.", "630 €", "à partir de"], ["Trio", "3 musiciens · 1 h", "Avec une chanteuse et un percussionniste (batterie ou cajón).", "950 €", "à partir de"]], "rep": [["Folk et country", "Les grands auteurs-compositeurs américains et britanniques, au banjo ou à la guitare."], ["Blues, soul et funk", "Des classiques qui font bouger, et quelques pépites méconnues."], ["Chansons originales", "Les titres de The Tree et de ses lives."]], "reviews": [["Excellente prestation. Large répertoire. Merci Marin pour ton professionnalisme et pour avoir su mettre l'ambiance à l'anniversaire de mon père.", "Raphaëlle A. · anniversaire"], ["Au-delà d'une voix qui s'accorde parfaitement avec son jeu musical, sa disponibilité, sa ponctualité et son adaptation sont autant de qualités appréciables.", "Institution nationale des Invalides · déjeuner country"], ["Très joli talent de chanteur et de guitariste.", "Sandrine H. · soirée privée"]], "faq": [["Apportez-vous le matériel ?", "Oui, je suis entièrement autonome en matériel jusqu'à 100 personnes."], ["Pouvez-vous apprendre une chanson pour nous ?", "Oui, j'ajoute volontiers à mon répertoire les chansons de votre choix."], ["Où trouver vos chansons ?", "Sur Bandcamp, où l'album The Tree est disponible."]], "links": [["Basé à", "Paris, déplacements possibles", ""], ["Musique", "marinfauvel.bandcamp.com", "https://marinfauvel.bandcamp.com"], ["Instagram", "@marin.fauvel", "https://www.instagram.com/marin.fauvel/"]], "gal": [["hd-marin-ElTO44.jpg", "Les mains de Marin sur la clarinette", "50% 40%"], ["marin-song.webp", "Marin et sa guitare", "50% 30%"], ["marin-c1c.webp", "Marin joue près d'une fenêtre", "50% 50%"], ["marin-gig.webp", "La guitare rouge de Marin", "50% 50%"]], "videos": [["FzKvpjRTUDU", "Fly Sparrow Fly, Peter Salett", "hd-marin-FzKv86.jpg", "50% 50%"], ["zRT8nPWwtwI", "Muskrat, Doc Watson, au banjo", "hd-marin-zRT839.jpg", "50% 50%"], ["vHVKXTyDTg4", "Freight Train, Elizabeth Cotten", "hd-marin-vHVK25.jpg", "50% 50%"], ["XNsGGFTWW08", "Petite Fleur, Sidney Bechet, à la clarinette", "hd-marin-XNsG50.jpg", "60% 30%"]]};
+const e=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+$('facts').innerHTML=D.facts.map(([n,l])=>`<div><b>${e(n)}</b>${e(l)}</div>`).join('');
+$('about').innerHTML=D.about.map(p=>`<p>${e(p)}</p>`).join('');
+$('ev').innerHTML=D.events.map(([t,d])=>`<div class="rv-in"><h3>${e(t)}</h3><p>${e(d)}</p></div>`).join('');
+$('fo').innerHTML=D.formules.map(f=>`<div class="li rv-in"><h3>${e(f[0])}<small>${e(f[1])}</small></h3><p>${e(f[2])}</p><span>${f[4]?`<i>${e(f[4])}</i>`:''}${e(f[3])}</span></div>`).join('');
+$('rp').innerHTML=D.rep.map(([t,d])=>`<div class="rv-in"><h3>${e(t)}</h3><p>${e(d)}</p></div>`).join('');
+$('gal').innerHTML=D.gal.map(([s,a,p])=>`<figure class="gr"><img src="img/${e(s)}" alt="${e(a)}" style="object-position:${e(p)}" loading="lazy"></figure>`).join('');
+$('vi').innerHTML=D.videos.map(([id,t,img,p])=>`<a class="gr" href="https://www.youtube.com/watch?v=${e(id)}" target="_blank" rel="noopener"><img src="img/${e(img)}" alt="" style="object-position:${e(p)}"><span><i>▶</i>${e(t)}</span></a>`).join('');
+$('rv').innerHTML=D.reviews.map(([q,w])=>`<blockquote class="rv-in"><p>« ${e(q)} »</p><cite>${e(w)}</cite></blockquote>`).join('');
+$('fq').innerHTML=D.faq.map(([q,a])=>`<details><summary>${e(q)}</summary><p>${e(a)}</p></details>`).join('');
+$('links').innerHTML=D.links.map(([l,t,h])=>`<li><small>${e(l)}</small>${h?`<a href="${e(h)}" target="_blank" rel="noopener">${e(t)}</a>`:e(t)}</li>`).join('');
+const g=$('gal');const step=d=>{const f=g.querySelector('figure');g.scrollBy({left:d*(f?f.offsetWidth+16:300),behavior:'smooth'})};
+$('gp').onclick=()=>step(-1);$('gn').onclick=()=>step(1);
+g.addEventListener('keydown',ev=>{if(ev.key==='ArrowRight')step(1);if(ev.key==='ArrowLeft')step(-1)});
+$('f').addEventListener('submit',ev=>{ev.preventDefault();$('ok').hidden=false});
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('on');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.rv-in').forEach(n=>io.observe(n));
+const hd=$('hd'),q=$('qbg'),rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const onS=()=>{hd.classList.toggle('s',scrollY>40);if(!rm){const r=q.parentElement.getBoundingClientRect();if(r.bottom>0&&r.top<innerHeight)q.style.transform=`translateY(${(r.top/innerHeight)*-8}%)`}};
+addEventListener('scroll',onS,{passive:true});onS();
+const hv=document.querySelector('.bgm video');if(hv&&rm)hv.pause();
+}
+</script>
+<div id="demo-note" style="position:fixed;left:12px;bottom:12px;z-index:9999;max-width:min(360px,calc(100vw - 24px));background:rgba(20,20,20,.88);color:#fff;font:500 12.5px/1.4 system-ui,sans-serif;padding:9px 32px 9px 12px;border-radius:10px;box-shadow:0 4px 18px rgba(0,0,0,.25)">
+Maquette de démonstration proposée à Marin Fauvel. Ce n'est pas un site officiel : rien n'est publié en leur nom.
+<button onclick="this.parentNode.remove()" aria-label="Fermer" style="position:absolute;top:4px;right:6px;background:none;border:0;color:#fff;font-size:16px;cursor:pointer">×</button></div>
+<style>@media(max-width:700px){#demo-note{bottom:92px}}</style>
+</body>
+</html>
