@@ -95,7 +95,6 @@ Object.assign(window.SITE, {
  "address": "31 rue des Anémones, 34170 Castelnau-le-Lez",
  "phone": "04 67 79 53 20",
  "email": "contact@kine-luna.fr",
- "doctolib": "",
  "hours": [
   [
    "Lundi",
@@ -245,6 +244,8 @@ Object.assign(window.SITE, {
  ],
  "zone": "Castelnau-le-Lez, Montpellier, Le Crès, Clapiers, Jacou",
  "formNote": "Rendez-vous par téléphone ou via ce formulaire, on vous rappelle pour confirmer.",
+ "doctolib": "",
+ "urgent": "",
  "phoneHref": "tel:+33467795320",
  "mapsUrl": "https://www.google.com/maps/search/?api=1&query=31+rue+des+An%C3%A9mones%2C+34170+Castelnau-le-Lez",
  "sampleNote": "Maquette proposée à Cédric Luna : textes et tarifs à valider ensemble. Avis issus de Google."

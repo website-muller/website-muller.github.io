@@ -220,6 +220,7 @@ Object.assign(window.SITE, {
  ],
  "zone": "Saint-Pons-la-Calm, Connaux, Bagnols-sur-Cèze, Gard rhodanien",
  "formNote": "Vous pouvez aussi réserver directement sur Doctolib.",
+ "urgent": "",
  "phoneHref": "tel:+33661123085",
  "mapsUrl": "https://www.google.com/maps/search/?api=1&query=7+impasse+du+Frigoulas%2C+30330+Saint-Pons-la-Calm",
  "sampleNote": "Maquette proposée à Edouard Rehm : textes et tarifs à valider ensemble. Avis issus de Google."

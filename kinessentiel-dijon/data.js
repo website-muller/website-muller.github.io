@@ -207,11 +207,12 @@ Object.assign(window.SITE, {
   "Seniors",
   "Sportifs"
  ],
- "rating": "",
  "reviewCount": 0,
- "reviews": [],
  "zone": "Dijon et agglomération",
  "formNote": "Gardez votre ordonnance sous la main. Vous pouvez aussi réserver directement sur Doctolib.",
+ "urgent": "",
+ "rating": "",
+ "reviews": [],
  "phoneHref": "tel:+33380429485",
  "mapsUrl": "https://www.google.com/maps/search/?api=1&query=2+avenue+Raymond+Poincar%C3%A9%2C+21000+Dijon",
  "sampleNote": "Maquette proposée à Kin'Essentiel : textes et tarifs à valider ensemble."

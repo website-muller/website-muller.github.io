@@ -91,7 +91,6 @@ Object.assign(window.SITE, {
   "alt": "img/a-tools.jpg",
   "detail": "img/a-tools.jpg"
  },
- "urgent": "",
  "city": "Ruy-Montceau",
  "address": "935 avenue des Cantinières, 38300 Ruy-Montceau",
  "founded": 1998,
@@ -260,6 +259,8 @@ Object.assign(window.SITE, {
  "zone": "Ruy-Montceau, Bourgoin-Jallieu, Villefontaine, L'Isle-d'Abeau, Saint-Savin, Cessieu, Le Grand-Lemps",
  "formTitle": "Demandez votre devis",
  "formNote": "Décrivez votre projet, on vous rappelle rapidement.",
+ "doctolib": "",
+ "urgent": "",
  "phoneHref": "tel:+33474438308",
  "mapsUrl": "https://www.google.com/maps/search/?api=1&query=935+avenue+des+Cantini%C3%A8res%2C+38300+Ruy-Montceau",
  "sampleNote": "Maquette proposée à ACS Rolland : textes et tarifs à valider ensemble. Avis issus de Google."

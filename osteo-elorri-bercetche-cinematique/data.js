@@ -214,6 +214,7 @@ Object.assign(window.SITE, {
  ],
  "zone": "Mauléon-Licharre, Soule, Pays basque intérieur",
  "formNote": "Vous pouvez aussi réserver directement sur Doctolib.",
+ "urgent": "",
  "phoneHref": "tel:+33620624455",
  "mapsUrl": "https://www.google.com/maps/search/?api=1&query=57+boulevard+Gambetta%2C+64130+Maul%C3%A9on-Licharre",
  "sampleNote": "Maquette proposée à Elorri Bercetche : textes et tarifs à valider ensemble. Avis issus de Google."

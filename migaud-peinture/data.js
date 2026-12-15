@@ -91,7 +91,6 @@ Object.assign(window.SITE, {
   "alt": "img/a-tools.jpg",
   "detail": "img/a-tools.jpg"
  },
- "urgent": "",
  "city": "Lagord",
  "address": "1 rue Henri Bessemer, 17140 Lagord",
  "founded": 1965,
@@ -241,12 +240,14 @@ Object.assign(window.SITE, {
   "Décoration",
   "Copropriétés"
  ],
- "rating": "",
  "reviewCount": 0,
- "reviews": [],
  "zone": "La Rochelle, Lagord, Puilboreau, Nieul-sur-Mer, Périgny, Aytré",
  "formTitle": "Demandez votre devis peinture",
  "formNote": "Décrivez votre projet, on vous rappelle pour fixer une visite.",
+ "doctolib": "",
+ "urgent": "",
+ "rating": "",
+ "reviews": [],
  "phoneHref": "tel:+33546674134",
  "mapsUrl": "https://www.google.com/maps/search/?api=1&query=1+rue+Henri+Bessemer%2C+17140+Lagord",
  "sampleNote": "Maquette proposée à Migaud Peinture : textes et tarifs à valider ensemble."

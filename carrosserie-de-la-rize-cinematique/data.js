@@ -264,6 +264,8 @@ Object.assign(window.SITE, {
   "Date",
   "Vos coordonnées"
  ],
+ "doctolib": "",
+ "urgent": "",
  "phoneHref": "tel:+33680922943",
  "mapsUrl": "https://www.google.com/maps/search/?api=1&query=10+rue+Louis+Saillant%2C+69120+Vaulx-en-Velin",
  "sampleNote": "Maquette proposée à Carrosserie de la Rize : textes et tarifs à valider ensemble. Avis issus de Google."

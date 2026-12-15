@@ -91,7 +91,6 @@ Object.assign(window.SITE, {
   "alt": "img/a-house.jpg",
   "detail": "img/a-tools.jpg"
  },
- "urgent": "",
  "city": "Charnay",
  "address": "53 route de Cessey, 25440 Charnay",
  "founded": 1996,
@@ -260,6 +259,8 @@ Object.assign(window.SITE, {
  "zone": "Doubs, Jura, Haute-Saône et départements limitrophes",
  "formTitle": "Demandez votre devis toiture",
  "formNote": "Décrivez votre projet, on vous rappelle pour fixer une visite.",
+ "doctolib": "",
+ "urgent": "",
  "phoneHref": "tel:+33381637475",
  "mapsUrl": "https://www.google.com/maps/search/?api=1&query=53+route+de+Cessey%2C+25440+Charnay",
  "sampleNote": "Maquette proposée à Bidal Toiture : textes et tarifs à valider ensemble. Avis issus de Google."

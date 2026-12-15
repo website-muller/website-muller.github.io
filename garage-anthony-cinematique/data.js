@@ -245,6 +245,8 @@ Object.assign(window.SITE, {
  ],
  "zone": "Strasbourg, Neudorf, Meinau, Illkirch, Eurométropole",
  "formNote": "Confirmation de votre créneau par téléphone.",
+ "doctolib": "",
+ "urgent": "",
  "images": {
   "hero": "img/g-hero.jpg",
   "wide": "img/g-hero.jpg",
