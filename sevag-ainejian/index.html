@@ -155,7 +155,7 @@ footer b{font-family:var(--disp);font-weight:var(--dw);font-size:22px;color:var(
 <header id="hd"><div class="w"><a class="logo" href="#top">Sevag Ainejian</a><nav><a href="#apropos">À propos</a><a href="#formules">Formules</a><a href="#repertoire">Répertoire</a><a href="#galerie">Galerie</a><a href="#avis">Avis</a></nav><a class="btn ac" href="#contact">Demander une date</a></div></header>
 
 <section class="hero full" id="top">
- <div class="bgm"><video autoplay muted loop playsinline poster="img/v-sevag.jpg" aria-label="Sevag Ainejian au piano à queue"><source src="img/v-sevag.mp4" type="video/mp4"></video></div>
+ <div class="bgm"><video style="animation:none" autoplay muted loop playsinline poster="img/v-sevag.jpg" aria-label="Sevag Ainejian au piano à queue"><source src="img/v-sevag.mp4" type="video/mp4"></video></div>
  <div class="w">
   <p class="k">Pianiste jazz · Paris</p>
   <h1>Sevag Ainejian</h1>
@@ -169,7 +169,7 @@ footer b{font-family:var(--disp);font-weight:var(--dw);font-size:22px;color:var(
  <p class="k rv-in">À propos</p>
  <p class="st rv-in">Huit ans loin du piano, puis le jazz. Aujourd'hui, une seule idée : <em>des couleurs, de l'écoute et de l'équilibre</em>, dans l'esprit de Bill Evans.</p>
  <div class="ab">
-  <div class="gr rv-in"><img src="img/hd-sevag-Q7qZ341c.jpg" alt="Sevag Ainejian souriant derrière son clavier en plein air"></div>
+  <div class="gr rv-in"><img src="img/hd-sevag-Q7qZ341c.jpg" alt="Sevag Ainejian souriant derrière son clavier en plein air" style=""></div>
   <div class="rv-in"><h2 style="margin-bottom:28px">Le conservatoire, un long silence, puis le jazz</h2><div id="about"></div></div>
  </div>
 </div></section>
@@ -237,8 +237,8 @@ $('about').innerHTML=D.about.map(p=>`<p>${e(p)}</p>`).join('');
 $('ev').innerHTML=D.events.map(([t,d])=>`<div class="rv-in"><h3>${e(t)}</h3><p>${e(d)}</p></div>`).join('');
 $('fo').innerHTML=D.formules.map(f=>`<div class="li rv-in"><h3>${e(f[0])}<small>${e(f[1])}</small></h3><p>${e(f[2])}</p><span>${f[4]?`<i>${e(f[4])}</i>`:''}${e(f[3])}</span></div>`).join('');
 $('rp').innerHTML=D.rep.map(([t,d])=>`<div class="rv-in"><h3>${e(t)}</h3><p>${e(d)}</p></div>`).join('');
-$('gal').innerHTML=D.gal.map(([s,a,p])=>`<figure class="gr"><img src="img/${e(s)}" alt="${e(a)}" style="object-position:${e(p)}" loading="lazy"></figure>`).join('');
-$('vi').innerHTML=D.videos.map(([id,t,img,p])=>`<a class="gr" href="https://www.youtube.com/watch?v=${e(id)}" target="_blank" rel="noopener"><img src="img/${e(img)}" alt="" style="object-position:${e(p)}"><span><i>▶</i>${e(t)}</span></a>`).join('');
+$('gal').innerHTML=D.gal.map(([s,a,p,z])=>`<figure class="gr"><img src="img/${e(s)}" alt="${e(a)}" style="object-position:${e(p)};${e(z||'')}" loading="lazy"></figure>`).join('');
+$('vi').innerHTML=D.videos.map(([id,t,img,p,z])=>`<a class="gr" href="https://www.youtube.com/watch?v=${e(id)}" target="_blank" rel="noopener"><img src="img/${e(img)}" alt="" style="object-position:${e(p)};${e(z||'')}"><span><i>▶</i>${e(t)}</span></a>`).join('');
 $('rv').innerHTML=D.reviews.map(([q,w])=>`<blockquote class="rv-in"><p>« ${e(q)} »</p><cite>${e(w)}</cite></blockquote>`).join('');
 $('fq').innerHTML=D.faq.map(([q,a])=>`<details><summary>${e(q)}</summary><p>${e(a)}</p></details>`).join('');
 $('links').innerHTML=D.links.map(([l,t,h])=>`<li><small>${e(l)}</small>${h?`<a href="${e(h)}" target="_blank" rel="noopener">${e(t)}</a>`:e(t)}</li>`).join('');
