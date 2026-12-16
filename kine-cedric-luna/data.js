@@ -76,25 +76,11 @@ window.SITE = {
 };
 
 Object.assign(window.SITE, {
- "name": "Cédric Luna",
- "short": "Luna",
- "trade": "Kinésithérapeute du sport · Posturologue",
- "tagline": "Trouver l'origine de la douleur, pour la soigner durablement",
- "intro": "Cabinet de kinésithérapie du sport et de posturologie à Castelnau-le-Lez, aux portes de Montpellier. Rééducation, analyse posturale et plateau technique : ondes de choc, échographie, cryothérapie.",
- "about": "Un diagnostic précis, puis un traitement qui vise la cause.",
- "aboutText": "Cédric Luna reçoit sportifs et patients du quotidien au 31 rue des Anémones. Ses patients soulignent sa capacité à trouver ce qu'ils avaient quand d'autres n'y étaient pas parvenus, et un suivi attentif séance après séance.",
- "quote": "Trouver l'origine, pas seulement soulager.",
- "images": {
-  "hero": "img/k-sport.jpg",
-  "wide": "img/k-gym.jpg",
-  "portrait": "img/k-portrait.jpg",
-  "alt": "img/k-band.jpg",
-  "detail": "img/k-knee.jpg"
- },
  "city": "Castelnau-le-Lez",
  "address": "31 rue des Anémones, 34170 Castelnau-le-Lez",
  "phone": "04 67 79 53 20",
  "email": "contact@kine-luna.fr",
+ "zone": "Castelnau-le-Lez, Montpellier, Le Crès, Clapiers, Jacou",
  "hours": [
   [
    "Lundi",
@@ -125,24 +111,47 @@ Object.assign(window.SITE, {
    "Fermé"
   ]
  ],
- "stats": [
+ "formNote": "Rendez-vous par téléphone ou via ce formulaire, on vous rappelle pour confirmer.",
+ "rating": "4,9",
+ "reviewCount": 118,
+ "reviews": [
+  {
+   "n": "Cléa V.",
+   "d": "il y a une semaine",
+   "t": "Je ne regretterai jamais d'avoir choisi le cabinet Luna. Cédric est un super kinésithérapeute, qui a su mieux déterminer que tout autre professionnel de santé ce que j'avais."
+  },
+  {
+   "n": "Céline V.",
+   "d": "il y a 3 mois",
+   "t": "Vous cherchez un kiné ? Le voilà ! Cédric, une pépite."
+  },
+  {
+   "n": "Zahra R.",
+   "d": "il y a une semaine",
+   "t": "Un kiné exceptionnel !"
+  }
+ ],
+ "reasons": [
   [
-   "4,9",
-   "note Google"
+   "Diagnostic précis",
+   "L'origine de la douleur, pas seulement le symptôme."
   ],
   [
-   "118",
-   "avis patients"
+   "Plateau technique",
+   "Ondes de choc, échographie, Huber Motion Lab."
   ],
   [
-   "19h30",
-   "derniers rendez-vous"
+   "Spécialiste du sport",
+   "Retour à la pratique en sécurité."
   ],
   [
-   "5 j / 7",
-   "du lundi au vendredi"
+   "Ouvert tard",
+   "Jusqu'à 19h30 en semaine."
   ]
  ],
+ "about": "Un diagnostic précis, puis un traitement qui vise la cause.",
+ "aboutText": "Cédric Luna reçoit sportifs et patients du quotidien au 31 rue des Anémones. Ses patients soulignent sa capacité à trouver ce qu'ils avaient quand d'autres n'y étaient pas parvenus, et un suivi attentif séance après séance.",
+ "quote": "Trouver l'origine, pas seulement soulager.",
  "services": [
   {
    "id": "sport",
@@ -195,24 +204,6 @@ Object.assign(window.SITE, {
  ],
  "priceNote": "Séances sur prescription remboursées par l'Assurance maladie. Les tarifs des soins hors nomenclature s'affichent ici.",
  "priceNote2": "Séances sur prescription médicale.",
- "reasons": [
-  [
-   "Diagnostic précis",
-   "L'origine de la douleur, pas seulement le symptôme."
-  ],
-  [
-   "Plateau technique",
-   "Ondes de choc, échographie, Huber Motion Lab."
-  ],
-  [
-   "Spécialiste du sport",
-   "Retour à la pratique en sécurité."
-  ],
-  [
-   "Ouvert tard",
-   "Jusqu'à 19h30 en semaine."
-  ]
- ],
  "tagsLabel": "Nous prenons en charge",
  "tags": [
   "Entorses",
@@ -223,27 +214,36 @@ Object.assign(window.SITE, {
   "Proprioception",
   "Récupération"
  ],
- "rating": "4,9",
- "reviewCount": 118,
- "reviews": [
-  {
-   "n": "Cléa V.",
-   "d": "il y a une semaine",
-   "t": "Je ne regretterai jamais d'avoir choisi le cabinet Luna. Cédric est un super kinésithérapeute, qui a su mieux déterminer que tout autre professionnel de santé ce que j'avais."
-  },
-  {
-   "n": "Céline V.",
-   "d": "il y a 3 mois",
-   "t": "Vous cherchez un kiné ? Le voilà ! Cédric, une pépite."
-  },
-  {
-   "n": "Zahra R.",
-   "d": "il y a une semaine",
-   "t": "Un kiné exceptionnel !"
-  }
+ "stats": [
+  [
+   "4,9",
+   "note Google"
+  ],
+  [
+   "118",
+   "avis patients"
+  ],
+  [
+   "19h30",
+   "derniers rendez-vous"
+  ],
+  [
+   "5 j / 7",
+   "du lundi au vendredi"
+  ]
  ],
- "zone": "Castelnau-le-Lez, Montpellier, Le Crès, Clapiers, Jacou",
- "formNote": "Rendez-vous par téléphone ou via ce formulaire, on vous rappelle pour confirmer.",
+ "short": "Luna",
+ "trade": "Kinésithérapeute du sport · Posturologue",
+ "tagline": "Trouver l'origine de la douleur, pour la soigner durablement",
+ "intro": "Cabinet de kinésithérapie du sport et de posturologie à Castelnau-le-Lez, aux portes de Montpellier. Rééducation, analyse posturale et plateau technique : ondes de choc, échographie, cryothérapie.",
+ "name": "Cédric Luna",
+ "images": {
+  "hero": "img/k-sport.jpg",
+  "wide": "img/k-gym.jpg",
+  "portrait": "img/k-portrait.jpg",
+  "alt": "img/k-band.jpg",
+  "detail": "img/k-knee.jpg"
+ },
  "doctolib": "",
  "urgent": "",
  "phoneHref": "tel:+33467795320",

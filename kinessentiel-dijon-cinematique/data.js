@@ -76,18 +76,11 @@ window.SITE = {
 };
 
 Object.assign(window.SITE, {
- "name": "Kin'Essentiel",
- "short": "Kin'Essentiel",
- "trade": "Cabinet de kinésithérapie",
- "tagline": "Bouger mieux, à votre rythme",
- "intro": "Cabinet de kinésithérapie avenue Raymond Poincaré à Dijon. Emilie Huard, masseur-kinésithérapeute conventionnée, vous reçoit du lundi au jeudi après-midi. Rendez-vous en ligne sur Doctolib.",
- "about": "Un cabinet à l'écoute, ouvert à toutes et à tous.",
- "aboutText": "Au Kin'Essentiel, chaque patient est reçu avec bienveillance, quel que soit son âge ou sa situation. Rééducation, dos, sport : on construit ensemble un programme adapté à vos objectifs.",
- "quote": "Un programme adapté à chacun.",
  "city": "Dijon",
  "address": "2 avenue Raymond Poincaré, 21000 Dijon",
  "phone": "03 80 42 94 85",
  "email": "kine@ehuard.fr",
+ "zone": "Dijon et agglomération",
  "doctolib": "https://www.doctolib.fr/masseur-kinesitherapeute/dijon/emilie-huard-dijon",
  "hours": [
   [
@@ -119,24 +112,29 @@ Object.assign(window.SITE, {
    "Fermé"
   ]
  ],
- "stats": [
+ "formNote": "Gardez votre ordonnance sous la main. Vous pouvez aussi réserver directement sur Doctolib.",
+ "reviewCount": 0,
+ "reasons": [
   [
-   "Secteur 1",
-   "conventionnée"
+   "Conventionnée",
+   "Séances remboursées sur prescription."
   ],
   [
-   "4 j / 7",
-   "du lundi au jeudi"
+   "Réservation en ligne",
+   "Créneaux disponibles sur Doctolib."
   ],
   [
-   "19h",
-   "derniers rendez-vous"
+   "Cabinet inclusif",
+   "Un accueil bienveillant pour toutes et tous."
   ],
   [
-   "Doctolib",
-   "réservation en ligne"
+   "Centre de Dijon",
+   "Avenue Raymond Poincaré."
   ]
  ],
+ "about": "Un cabinet à l'écoute, ouvert à toutes et à tous.",
+ "aboutText": "Au Kin'Essentiel, chaque patient est reçu avec bienveillance, quel que soit son âge ou sa situation. Rééducation, dos, sport : on construit ensemble un programme adapté à vos objectifs.",
+ "quote": "Un programme adapté à chacun.",
  "services": [
   {
    "id": "ortho",
@@ -181,24 +179,6 @@ Object.assign(window.SITE, {
  ],
  "priceNote": "Séances sur prescription, remboursées par l'Assurance maladie et votre mutuelle.",
  "priceNote2": "Masseur-kinésithérapeute conventionnée, séances sur prescription.",
- "reasons": [
-  [
-   "Conventionnée",
-   "Séances remboursées sur prescription."
-  ],
-  [
-   "Réservation en ligne",
-   "Créneaux disponibles sur Doctolib."
-  ],
-  [
-   "Cabinet inclusif",
-   "Un accueil bienveillant pour toutes et tous."
-  ],
-  [
-   "Centre de Dijon",
-   "Avenue Raymond Poincaré."
-  ]
- ],
  "tags": [
   "Entorses",
   "Prothèses",
@@ -207,9 +187,29 @@ Object.assign(window.SITE, {
   "Seniors",
   "Sportifs"
  ],
- "reviewCount": 0,
- "zone": "Dijon et agglomération",
- "formNote": "Gardez votre ordonnance sous la main. Vous pouvez aussi réserver directement sur Doctolib.",
+ "stats": [
+  [
+   "Secteur 1",
+   "conventionnée"
+  ],
+  [
+   "4 j / 7",
+   "du lundi au jeudi"
+  ],
+  [
+   "19h",
+   "derniers rendez-vous"
+  ],
+  [
+   "Doctolib",
+   "réservation en ligne"
+  ]
+ ],
+ "short": "Kin'Essentiel",
+ "trade": "Cabinet de kinésithérapie",
+ "tagline": "Bouger mieux, à votre rythme",
+ "intro": "Cabinet de kinésithérapie avenue Raymond Poincaré à Dijon. Emilie Huard, masseur-kinésithérapeute conventionnée, vous reçoit du lundi au jeudi après-midi. Rendez-vous en ligne sur Doctolib.",
+ "name": "Kin'Essentiel",
  "urgent": "",
  "rating": "",
  "reviews": [],

@@ -76,41 +76,11 @@ window.SITE = {
 };
 
 Object.assign(window.SITE, {
- "name": "Carrosserie de la Rize",
- "short": "La Rize",
- "trade": "Carrosserie et peinture automobile",
- "tagline": "Votre carrosserie réparée avec soin, à Vaulx-en-Velin",
- "intro": "Atelier de carrosserie rue Louis Saillant : réparation après sinistre, peinture, remplacement d'éléments et petites réparations. Devis clair et dossier suivi avec votre assurance.",
- "about": "Un atelier à taille humaine, où le patron suit votre voiture du devis à la restitution.",
- "aboutText": "Stéphane et son équipe vous accueillent au 10 rue Louis Saillant, du lundi au vendredi sans coupure. Les clients parlent d'un travail minutieux, de délais courts et d'un vrai suivi avec l'assurance.",
- "quote": "Chaque réparation se voit. Alors on la soigne.",
- "bookShort": "Devis",
- "bookVerb": "Demander un devis",
- "cta": "Demander un devis",
- "images": {
-  "hero": "img/g-detail.jpg",
-  "wide": "img/g-hero.jpg",
-  "portrait": "img/g-mechanic.jpg",
-  "alt": "img/g-portrait.jpg",
-  "detail": "img/g-detail.jpg"
- },
- "servicesTitle": "Carrosserie, peinture et réparations",
- "servicesTitle2": "Nos interventions",
- "priceNote": "Chaque réparation est chiffrée gratuitement avant travaux.",
- "priceNote2": "Devis gratuit et détaillé, prise en charge avec votre assurance.",
- "tagsLabel": "Interventions",
- "tags": [
-  "Chocs et rayures",
-  "Pare-chocs",
-  "Ailes et portières",
-  "Peinture",
-  "Lève-vitres",
-  "Sinistres assurance"
- ],
  "city": "Vaulx-en-Velin",
  "address": "10 rue Louis Saillant, 69120 Vaulx-en-Velin",
  "phone": "06 80 92 29 43",
  "email": "contact@carrosserie-de-la-rize.fr",
+ "zone": "Vaulx-en-Velin, Villeurbanne, Bron, Décines, Lyon Est",
  "hours": [
   [
    "Lundi",
@@ -141,24 +111,73 @@ Object.assign(window.SITE, {
    "Fermé"
   ]
  ],
- "stats": [
+ "formTitle": "Demandez votre devis carrosserie",
+ "formNote": "Décrivez les dégâts, on vous rappelle pour fixer un rendez-vous.",
+ "stepNames": [
+  "Véhicule et intervention",
+  "Date",
+  "Vos coordonnées"
+ ],
+ "rating": "5,0",
+ "reviewCount": 22,
+ "reviews": [
+  {
+   "n": "Breaky S.",
+   "d": "il y a un mois",
+   "t": "Stéphane est un excellent professionnel d'une grande gentillesse. Son travail sur ma carrosserie a été réalisé avec beaucoup de soin."
+  },
+  {
+   "n": "Catherine P.",
+   "d": "il y a 2 ans",
+   "t": "Réparation de carrosserie : délai court et travail très minutieux. Le patron a encaissé mon chèque seulement quand mon assureur m'avait remboursé. Entreprise très sérieuse."
+  },
+  {
+   "n": "Hélène",
+   "d": "il y a 2 ans",
+   "t": "J'ai eu un rendez-vous rapidement pour remplacer mon mécanisme de fenêtre, pour un prix très correct. Accueil sympathique."
+  }
+ ],
+ "steps": [
   [
-   "5,0",
-   "note Google"
+   "Vous nous montrez les dégâts",
+   "Photos via le formulaire ou passage à l'atelier."
   ],
   [
-   "22",
-   "avis clients"
+   "Devis et assurance",
+   "Devis détaillé, échange direct avec votre assureur."
   ],
   [
-   "5 j / 7",
-   "du lundi au vendredi"
+   "Réparation",
+   "Carrosserie et peinture réalisées à l'atelier."
   ],
   [
-   "9h – 19h",
-   "sans coupure le midi"
+   "Restitution",
+   "Vous récupérez votre voiture remise en état."
   ]
  ],
+ "reasons": [
+  [
+   "Suivi avec l'assurance",
+   "Le dossier est suivi jusqu'au remboursement."
+  ],
+  [
+   "Travail minutieux",
+   "Le soin du détail salué par les clients."
+  ],
+  [
+   "Rendez-vous rapide",
+   "Un créneau proposé sans attendre des semaines."
+  ],
+  [
+   "Prix correct",
+   "Devis clair avant toute intervention."
+  ]
+ ],
+ "about": "Un atelier à taille humaine, où le patron suit votre voiture du devis à la restitution.",
+ "aboutText": "Stéphane et son équipe vous accueillent au 10 rue Louis Saillant, du lundi au vendredi sans coupure. Les clients parlent d'un travail minutieux, de délais courts et d'un vrai suivi avec l'assurance.",
+ "quote": "Chaque réparation se voit. Alors on la soigne.",
+ "servicesTitle": "Carrosserie, peinture et réparations",
+ "servicesTitle2": "Nos interventions",
  "services": [
   {
    "id": "sinistre",
@@ -201,69 +220,50 @@ Object.assign(window.SITE, {
    "icon": "star"
   }
  ],
- "steps": [
+ "priceNote": "Chaque réparation est chiffrée gratuitement avant travaux.",
+ "priceNote2": "Devis gratuit et détaillé, prise en charge avec votre assurance.",
+ "tagsLabel": "Interventions",
+ "tags": [
+  "Chocs et rayures",
+  "Pare-chocs",
+  "Ailes et portières",
+  "Peinture",
+  "Lève-vitres",
+  "Sinistres assurance"
+ ],
+ "stats": [
   [
-   "Vous nous montrez les dégâts",
-   "Photos via le formulaire ou passage à l'atelier."
+   "5,0",
+   "note Google"
   ],
   [
-   "Devis et assurance",
-   "Devis détaillé, échange direct avec votre assureur."
+   "22",
+   "avis clients"
   ],
   [
-   "Réparation",
-   "Carrosserie et peinture réalisées à l'atelier."
+   "5 j / 7",
+   "du lundi au vendredi"
   ],
   [
-   "Restitution",
-   "Vous récupérez votre voiture remise en état."
+   "9h – 19h",
+   "sans coupure le midi"
   ]
  ],
- "reasons": [
-  [
-   "Suivi avec l'assurance",
-   "Le dossier est suivi jusqu'au remboursement."
-  ],
-  [
-   "Travail minutieux",
-   "Le soin du détail salué par les clients."
-  ],
-  [
-   "Rendez-vous rapide",
-   "Un créneau proposé sans attendre des semaines."
-  ],
-  [
-   "Prix correct",
-   "Devis clair avant toute intervention."
-  ]
- ],
- "rating": "5,0",
- "reviewCount": 22,
- "reviews": [
-  {
-   "n": "Breaky S.",
-   "d": "il y a un mois",
-   "t": "Stéphane est un excellent professionnel d'une grande gentillesse. Son travail sur ma carrosserie a été réalisé avec beaucoup de soin."
-  },
-  {
-   "n": "Catherine P.",
-   "d": "il y a 2 ans",
-   "t": "Réparation de carrosserie : délai court et travail très minutieux. Le patron a encaissé mon chèque seulement quand mon assureur m'avait remboursé. Entreprise très sérieuse."
-  },
-  {
-   "n": "Hélène",
-   "d": "il y a 2 ans",
-   "t": "J'ai eu un rendez-vous rapidement pour remplacer mon mécanisme de fenêtre, pour un prix très correct. Accueil sympathique."
-  }
- ],
- "zone": "Vaulx-en-Velin, Villeurbanne, Bron, Décines, Lyon Est",
- "formTitle": "Demandez votre devis carrosserie",
- "formNote": "Décrivez les dégâts, on vous rappelle pour fixer un rendez-vous.",
- "stepNames": [
-  "Véhicule et intervention",
-  "Date",
-  "Vos coordonnées"
- ],
+ "short": "La Rize",
+ "trade": "Carrosserie et peinture automobile",
+ "tagline": "Votre carrosserie réparée avec soin, à Vaulx-en-Velin",
+ "intro": "Atelier de carrosserie rue Louis Saillant : réparation après sinistre, peinture, remplacement d'éléments et petites réparations. Devis clair et dossier suivi avec votre assurance.",
+ "cta": "Demander un devis",
+ "bookShort": "Devis",
+ "bookVerb": "Demander un devis",
+ "name": "Carrosserie de la Rize",
+ "images": {
+  "hero": "img/g-detail.jpg",
+  "wide": "img/g-hero.jpg",
+  "portrait": "img/g-mechanic.jpg",
+  "alt": "img/g-portrait.jpg",
+  "detail": "img/g-detail.jpg"
+ },
  "doctolib": "",
  "urgent": "",
  "phoneHref": "tel:+33680922943",

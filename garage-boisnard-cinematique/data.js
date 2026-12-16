@@ -76,18 +76,11 @@ window.SITE = {
 };
 
 Object.assign(window.SITE, {
- "name": "Garage Boisnard",
- "short": "Boisnard",
- "trade": "Mécanique toutes marques",
- "tagline": "Un garage honnête, au cœur de Rennes",
- "intro": "Entretien, vidange, freinage et réparations toutes marques, boulevard de l'Yser à Rennes. On répare ce qui doit l'être, au juste prix.",
- "about": "Un garage « à l'ancienne », dans le bon sens du terme.",
- "aboutText": "Au Garage Boisnard, pas de contrôles superflus ni de pièces hors de prix : on vous explique, vous décidez. C'est ce que retiennent nos clients : un accueil chaleureux, des conseils honnêtes et des tarifs raisonnables, loin des factures de concession.",
- "quote": "On répare ce qui doit l'être, au juste prix.",
  "city": "Rennes",
  "address": "9 boulevard de l'Yser, 35000 Rennes",
  "phone": "02 99 50 62 53",
  "email": "garageboisnard@wanadoo.fr",
+ "zone": "Rennes centre et agglomération",
  "hours": [
   [
    "Lundi",
@@ -118,24 +111,60 @@ Object.assign(window.SITE, {
    "Fermé"
   ]
  ],
- "stats": [
+ "formNote": "Confirmation de votre créneau par téléphone.",
+ "rating": "4,4",
+ "reviewCount": 91,
+ "reviews": [
+  {
+   "n": "Marjolaine S.",
+   "d": "il y a un an",
+   "t": "Super expérience ! Venue pour une vidange : accueil chaleureux, service rapide et pro, et de bons conseils en prime. L'équipe est souriante, honnête et à l'écoute. Je recommande sans hésiter."
+  },
+  {
+   "n": "Jean-Pierre O.",
+   "d": "il y a 9 mois",
+   "t": "Enfin un garage « à l'ancienne » qui sait faire une réparation a minima quand on le lui demande, sans frais de devis, contrôles superflus ni pièces hors de prix."
+  }
+ ],
+ "steps": [
   [
-   "4,4",
-   "note Google"
+   "Vous prenez rendez-vous",
+   "Par téléphone ou via le formulaire."
   ],
   [
-   "91",
-   "avis clients"
+   "Diagnostic",
+   "Le mécanicien regarde et vous explique."
   ],
   [
-   "5 j / 7",
-   "du lundi au vendredi"
+   "Vous validez",
+   "Rien n'est fait sans votre accord."
   ],
   [
-   "Clemenceau",
-   "en centre-ville"
+   "Vous récupérez la voiture",
+   "Facture claire et détaillée."
   ]
  ],
+ "reasons": [
+  [
+   "Juste prix",
+   "Seulement les réparations nécessaires."
+  ],
+  [
+   "Conseils honnêtes",
+   "Des explications claires, sans jargon."
+  ],
+  [
+   "Toutes marques",
+   "Citadines, familiales, utilitaires."
+  ],
+  [
+   "Centre-ville",
+   "Boulevard de l'Yser, quartier Clemenceau."
+  ]
+ ],
+ "about": "Un garage « à l'ancienne », dans le bon sens du terme.",
+ "aboutText": "Au Garage Boisnard, pas de contrôles superflus ni de pièces hors de prix : on vous explique, vous décidez. C'est ce que retiennent nos clients : un accueil chaleureux, des conseils honnêtes et des tarifs raisonnables, loin des factures de concession.",
+ "quote": "On répare ce qui doit l'être, au juste prix.",
  "services": [
   {
    "id": "vidange",
@@ -188,58 +217,29 @@ Object.assign(window.SITE, {
  ],
  "priceNote": "Exemple de présentation : vos tarifs réels s'affichent ici. Devis gratuit avant chaque intervention.",
  "priceNote2": "Devis gratuit, rien n'est fait sans votre accord.",
- "steps": [
+ "stats": [
   [
-   "Vous prenez rendez-vous",
-   "Par téléphone ou via le formulaire."
+   "4,4",
+   "note Google"
   ],
   [
-   "Diagnostic",
-   "Le mécanicien regarde et vous explique."
+   "91",
+   "avis clients"
   ],
   [
-   "Vous validez",
-   "Rien n'est fait sans votre accord."
+   "5 j / 7",
+   "du lundi au vendredi"
   ],
   [
-   "Vous récupérez la voiture",
-   "Facture claire et détaillée."
+   "Clemenceau",
+   "en centre-ville"
   ]
  ],
- "reasons": [
-  [
-   "Juste prix",
-   "Seulement les réparations nécessaires."
-  ],
-  [
-   "Conseils honnêtes",
-   "Des explications claires, sans jargon."
-  ],
-  [
-   "Toutes marques",
-   "Citadines, familiales, utilitaires."
-  ],
-  [
-   "Centre-ville",
-   "Boulevard de l'Yser, quartier Clemenceau."
-  ]
- ],
- "rating": "4,4",
- "reviewCount": 91,
- "reviews": [
-  {
-   "n": "Marjolaine S.",
-   "d": "il y a un an",
-   "t": "Super expérience ! Venue pour une vidange : accueil chaleureux, service rapide et pro, et de bons conseils en prime. L'équipe est souriante, honnête et à l'écoute. Je recommande sans hésiter."
-  },
-  {
-   "n": "Jean-Pierre O.",
-   "d": "il y a 9 mois",
-   "t": "Enfin un garage « à l'ancienne » qui sait faire une réparation a minima quand on le lui demande, sans frais de devis, contrôles superflus ni pièces hors de prix."
-  }
- ],
- "zone": "Rennes centre et agglomération",
- "formNote": "Confirmation de votre créneau par téléphone.",
+ "short": "Boisnard",
+ "trade": "Mécanique toutes marques",
+ "tagline": "Un garage honnête, au cœur de Rennes",
+ "intro": "Entretien, vidange, freinage et réparations toutes marques, boulevard de l'Yser à Rennes. On répare ce qui doit l'être, au juste prix.",
+ "name": "Garage Boisnard",
  "doctolib": "",
  "urgent": "",
  "images": {

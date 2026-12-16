@@ -76,26 +76,11 @@ window.SITE = {
 };
 
 Object.assign(window.SITE, {
- "name": "ACS Rolland",
- "short": "Rolland",
- "trade": "Chauffage, plomberie et rénovation",
- "tagline": "Votre confort, de la pompe à chaleur à la salle de bain",
- "intro": "Entreprise familiale près de Bourgoin-Jallieu : pompes à chaleur, chauffage bois et solaire, plomberie et rénovation de salles de bain. Installation, entretien et dépannage chez les particuliers.",
- "about": "Une entreprise familiale, artisan de la rénovation depuis 1998.",
- "aboutText": "Créée par M. Rolland en 1998, ACS Rolland intervient depuis Ruy-Montceau et son antenne de Chabons, de Villefontaine au Grand-Lemps. Les clients saluent une intervention rapide, sérieuse et un vrai sens du contact.",
- "quote": "Intervention rapide et travail de qualité.",
- "images": {
-  "hero": "img/a-bathroom.jpg",
-  "wide": "img/a-house.jpg",
-  "portrait": "img/a-plumber.jpg",
-  "alt": "img/a-tools.jpg",
-  "detail": "img/a-tools.jpg"
- },
  "city": "Ruy-Montceau",
  "address": "935 avenue des Cantinières, 38300 Ruy-Montceau",
- "founded": 1998,
  "phone": "04 74 43 83 08",
  "email": "acsrolland@wanadoo.fr",
+ "zone": "Ruy-Montceau, Bourgoin-Jallieu, Villefontaine, L'Isle-d'Abeau, Saint-Savin, Cessieu, Le Grand-Lemps",
  "hours": [
   [
    "Lundi",
@@ -126,24 +111,62 @@ Object.assign(window.SITE, {
    "Fermé"
   ]
  ],
- "stats": [
+ "formTitle": "Demandez votre devis",
+ "formNote": "Décrivez votre projet, on vous rappelle rapidement.",
+ "rating": "4,6",
+ "reviewCount": 10,
+ "reviews": [
+  {
+   "n": "Laurent B.",
+   "d": "il y a 10 mois",
+   "t": "J'ai fait appel à ACS Rolland suite à une fuite sur mon chauffe-eau électrique et je suis entièrement satisfait de son intervention. Il a pris le temps d'analyser le problème avec sérieux et précision."
+  },
+  {
+   "n": "Luc P.",
+   "d": "il y a un an",
+   "t": "Intervention rapide et travail de qualité. En plus ils sont sympas ! Un grand merci."
+  }
+ ],
+ "steps": [
   [
-   "1998",
-   "année de création"
+   "Vous décrivez le besoin",
+   "Par le formulaire ou par téléphone."
   ],
   [
-   "4,6",
-   "note Google"
+   "Visite et devis gratuit",
+   "On passe chez vous et on vous remet un devis détaillé."
   ],
   [
-   "2",
-   "sites : Ruy et Chabons"
+   "Travaux",
+   "Date fixée ensemble, chantier propre."
   ],
   [
-   "3",
-   "métiers sous un même toit"
+   "Suivi",
+   "Entretien et dépannage de vos équipements."
   ]
  ],
+ "reasons": [
+  [
+   "Depuis 1998",
+   "Une entreprise familiale."
+  ],
+  [
+   "Énergies renouvelables",
+   "Pompe à chaleur, bois, solaire."
+  ],
+  [
+   "Salles de bain",
+   "Rénovation clé en main."
+  ],
+  [
+   "Ruy et Chabons",
+   "Deux sites près de chez vous."
+  ]
+ ],
+ "about": "Une entreprise familiale, artisan de la rénovation depuis 1998.",
+ "aboutText": "Créée par M. Rolland en 1998, ACS Rolland intervient depuis Ruy-Montceau et son antenne de Chabons, de Villefontaine au Grand-Lemps. Les clients saluent une intervention rapide, sérieuse et un vrai sens du contact.",
+ "quote": "Intervention rapide et travail de qualité.",
+ "founded": 1998,
  "services": [
   {
    "id": "pac",
@@ -196,42 +219,6 @@ Object.assign(window.SITE, {
  ],
  "priceNote": "Chaque projet est chiffré gratuitement.",
  "priceNote2": "Devis gratuit et sans engagement.",
- "steps": [
-  [
-   "Vous décrivez le besoin",
-   "Par le formulaire ou par téléphone."
-  ],
-  [
-   "Visite et devis gratuit",
-   "On passe chez vous et on vous remet un devis détaillé."
-  ],
-  [
-   "Travaux",
-   "Date fixée ensemble, chantier propre."
-  ],
-  [
-   "Suivi",
-   "Entretien et dépannage de vos équipements."
-  ]
- ],
- "reasons": [
-  [
-   "Depuis 1998",
-   "Une entreprise familiale."
-  ],
-  [
-   "Énergies renouvelables",
-   "Pompe à chaleur, bois, solaire."
-  ],
-  [
-   "Salles de bain",
-   "Rénovation clé en main."
-  ],
-  [
-   "Ruy et Chabons",
-   "Deux sites près de chez vous."
-  ]
- ],
  "tagsLabel": "Savoir-faire",
  "tags": [
   "Pompes à chaleur",
@@ -242,23 +229,36 @@ Object.assign(window.SITE, {
   "Chauffe-eau",
   "Dépannage"
  ],
- "rating": "4,6",
- "reviewCount": 10,
- "reviews": [
-  {
-   "n": "Laurent B.",
-   "d": "il y a 10 mois",
-   "t": "J'ai fait appel à ACS Rolland suite à une fuite sur mon chauffe-eau électrique et je suis entièrement satisfait de son intervention. Il a pris le temps d'analyser le problème avec sérieux et précision."
-  },
-  {
-   "n": "Luc P.",
-   "d": "il y a un an",
-   "t": "Intervention rapide et travail de qualité. En plus ils sont sympas ! Un grand merci."
-  }
+ "stats": [
+  [
+   "1998",
+   "année de création"
+  ],
+  [
+   "4,6",
+   "note Google"
+  ],
+  [
+   "2",
+   "sites : Ruy et Chabons"
+  ],
+  [
+   "3",
+   "métiers sous un même toit"
+  ]
  ],
- "zone": "Ruy-Montceau, Bourgoin-Jallieu, Villefontaine, L'Isle-d'Abeau, Saint-Savin, Cessieu, Le Grand-Lemps",
- "formTitle": "Demandez votre devis",
- "formNote": "Décrivez votre projet, on vous rappelle rapidement.",
+ "short": "Rolland",
+ "trade": "Chauffage, plomberie et rénovation",
+ "tagline": "Votre confort, de la pompe à chaleur à la salle de bain",
+ "intro": "Entreprise familiale près de Bourgoin-Jallieu : pompes à chaleur, chauffage bois et solaire, plomberie et rénovation de salles de bain. Installation, entretien et dépannage chez les particuliers.",
+ "name": "ACS Rolland",
+ "images": {
+  "hero": "img/a-bathroom.jpg",
+  "wide": "img/a-house.jpg",
+  "portrait": "img/a-plumber.jpg",
+  "alt": "img/a-tools.jpg",
+  "detail": "img/a-tools.jpg"
+ },
  "doctolib": "",
  "urgent": "",
  "phoneHref": "tel:+33474438308",

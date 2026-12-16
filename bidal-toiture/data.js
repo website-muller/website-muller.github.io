@@ -76,26 +76,11 @@ window.SITE = {
 };
 
 Object.assign(window.SITE, {
- "name": "Bidal Toiture",
- "short": "Bidal",
- "trade": "Couverture, zinguerie et charpente",
- "tagline": "Votre toiture entre de bonnes mains depuis 1996",
- "intro": "Couverture, zinguerie, isolation de toiture, fenêtres de toit, charpente et ossature bois, en rénovation comme en construction. Entreprise qualifiée Qualibat, devis gratuit, dans le Doubs, le Jura et la Haute-Saône.",
- "about": "Une équipe de couvreurs qui travaille vite et bien.",
- "aboutText": "Depuis 1996, Bidal Toiture intervient sur les toitures du Doubs, du Jura et de la Haute-Saône : réfection complète, démolition et reconstruction, isolation, zinguerie. La qualification Qualibat ouvre droit aux aides de l'État pour vos travaux.",
- "quote": "Une toiture bien faite, c'est trente ans de tranquillité.",
- "images": {
-  "hero": "img/a-roof.jpg",
-  "wide": "img/a-house.jpg",
-  "portrait": "img/a-portrait.jpg",
-  "alt": "img/a-house.jpg",
-  "detail": "img/a-tools.jpg"
- },
  "city": "Charnay",
  "address": "53 route de Cessey, 25440 Charnay",
- "founded": 1996,
  "phone": "03 81 63 74 75",
  "email": "contact@bidal-toiture.com",
+ "zone": "Doubs, Jura, Haute-Saône et départements limitrophes",
  "hours": [
   [
    "Lundi",
@@ -126,24 +111,62 @@ Object.assign(window.SITE, {
    "Fermé"
   ]
  ],
- "stats": [
+ "formTitle": "Demandez votre devis toiture",
+ "formNote": "Décrivez votre projet, on vous rappelle pour fixer une visite.",
+ "rating": "4,7",
+ "reviewCount": 21,
+ "reviews": [
+  {
+   "n": "Christine G.",
+   "d": "il y a 5 jours",
+   "t": "Entière satisfaction suite à l'intervention de votre société. Le résultat est à la hauteur de mes attentes et offre un excellent rapport qualité-prix."
+  },
+  {
+   "n": "Nicolas L.",
+   "d": "il y a un an",
+   "t": "Entreprise Bidal Toiture au top. Les 3 salariés travaillent vite et bien. Démolition d'une vieille grange et réfection de la toiture de la maison. Je conseille vivement, 100 % en confiance."
+  }
+ ],
+ "steps": [
   [
-   "1996",
-   "année de création"
+   "Vous décrivez le projet",
+   "Par le formulaire ou par téléphone, photos bienvenues."
   ],
   [
-   "4,7",
-   "note Google"
+   "Visite et devis gratuit",
+   "On passe voir la toiture et on vous remet un devis détaillé."
+  ],
+  [
+   "Chantier",
+   "Date fixée ensemble, chantier propre."
+  ],
+  [
+   "Réception",
+   "Contrôle final avec vous et facture conforme aux aides."
+  ]
+ ],
+ "reasons": [
+  [
+   "Depuis 1996",
+   "Près de 30 ans de chantiers."
   ],
   [
    "Qualibat",
-   "entreprise qualifiée"
+   "Travaux éligibles aux aides de l'État."
   ],
   [
-   "3",
-   "départements couverts"
+   "Devis gratuit",
+   "Visite et chiffrage sans engagement."
+  ],
+  [
+   "Neuf et rénovation",
+   "De la réparation à la toiture complète."
   ]
  ],
+ "about": "Une équipe de couvreurs qui travaille vite et bien.",
+ "aboutText": "Depuis 1996, Bidal Toiture intervient sur les toitures du Doubs, du Jura et de la Haute-Saône : réfection complète, démolition et reconstruction, isolation, zinguerie. La qualification Qualibat ouvre droit aux aides de l'État pour vos travaux.",
+ "quote": "Une toiture bien faite, c'est trente ans de tranquillité.",
+ "founded": 1996,
  "services": [
   {
    "id": "couverture",
@@ -196,42 +219,6 @@ Object.assign(window.SITE, {
  ],
  "priceNote": "Chaque chantier est chiffré gratuitement après visite.",
  "priceNote2": "Devis gratuit et sans engagement.",
- "steps": [
-  [
-   "Vous décrivez le projet",
-   "Par le formulaire ou par téléphone, photos bienvenues."
-  ],
-  [
-   "Visite et devis gratuit",
-   "On passe voir la toiture et on vous remet un devis détaillé."
-  ],
-  [
-   "Chantier",
-   "Date fixée ensemble, chantier propre."
-  ],
-  [
-   "Réception",
-   "Contrôle final avec vous et facture conforme aux aides."
-  ]
- ],
- "reasons": [
-  [
-   "Depuis 1996",
-   "Près de 30 ans de chantiers."
-  ],
-  [
-   "Qualibat",
-   "Travaux éligibles aux aides de l'État."
-  ],
-  [
-   "Devis gratuit",
-   "Visite et chiffrage sans engagement."
-  ],
-  [
-   "Neuf et rénovation",
-   "De la réparation à la toiture complète."
-  ]
- ],
  "tagsLabel": "Savoir-faire",
  "tags": [
   "Tuiles",
@@ -242,23 +229,36 @@ Object.assign(window.SITE, {
   "Charpente",
   "Ossature bois"
  ],
- "rating": "4,7",
- "reviewCount": 21,
- "reviews": [
-  {
-   "n": "Christine G.",
-   "d": "il y a 5 jours",
-   "t": "Entière satisfaction suite à l'intervention de votre société. Le résultat est à la hauteur de mes attentes et offre un excellent rapport qualité-prix."
-  },
-  {
-   "n": "Nicolas L.",
-   "d": "il y a un an",
-   "t": "Entreprise Bidal Toiture au top. Les 3 salariés travaillent vite et bien. Démolition d'une vieille grange et réfection de la toiture de la maison. Je conseille vivement, 100 % en confiance."
-  }
+ "stats": [
+  [
+   "1996",
+   "année de création"
+  ],
+  [
+   "4,7",
+   "note Google"
+  ],
+  [
+   "Qualibat",
+   "entreprise qualifiée"
+  ],
+  [
+   "3",
+   "départements couverts"
+  ]
  ],
- "zone": "Doubs, Jura, Haute-Saône et départements limitrophes",
- "formTitle": "Demandez votre devis toiture",
- "formNote": "Décrivez votre projet, on vous rappelle pour fixer une visite.",
+ "short": "Bidal",
+ "trade": "Couverture, zinguerie et charpente",
+ "tagline": "Votre toiture entre de bonnes mains depuis 1996",
+ "intro": "Couverture, zinguerie, isolation de toiture, fenêtres de toit, charpente et ossature bois, en rénovation comme en construction. Entreprise qualifiée Qualibat, devis gratuit, dans le Doubs, le Jura et la Haute-Saône.",
+ "name": "Bidal Toiture",
+ "images": {
+  "hero": "img/a-roof.jpg",
+  "wide": "img/a-house.jpg",
+  "portrait": "img/a-portrait.jpg",
+  "alt": "img/a-house.jpg",
+  "detail": "img/a-tools.jpg"
+ },
  "doctolib": "",
  "urgent": "",
  "phoneHref": "tel:+33381637475",

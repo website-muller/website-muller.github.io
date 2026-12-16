@@ -76,18 +76,11 @@ window.SITE = {
 };
 
 Object.assign(window.SITE, {
- "name": "Edouard Rehm",
- "short": "Rehm",
- "trade": "Ostéopathe D.O.",
- "tagline": "Soulager durablement, en prenant le temps d'expliquer",
- "intro": "Ostéopathe D.O. à Saint-Pons-la-Calm, à côté de Connaux et de Bagnols-sur-Cèze. Mal de dos, douleurs intercostales, tensions : des séances efficaces et des explications claires. Rendez-vous sur Doctolib.",
- "about": "Comprendre l'origine de la douleur, et vous expliquer chaque geste.",
- "aboutText": "Edouard Rehm prend le temps d'échanger avant de traiter et explique ce qu'il fait et pourquoi. Ses patients le décrivent comme efficace dès les premières séances, et reviennent souvent en famille.",
- "quote": "Prendre le temps, expliquer, soulager.",
  "city": "Saint-Pons-la-Calm",
  "address": "7 impasse du Frigoulas, 30330 Saint-Pons-la-Calm",
  "phone": "06 61 12 30 85",
  "email": "nascostobtc@pm.me",
+ "zone": "Saint-Pons-la-Calm, Connaux, Bagnols-sur-Cèze, Gard rhodanien",
  "doctolib": "https://www.doctolib.fr/osteopathe/connaux/edouard-rehm",
  "hours": [
   [
@@ -119,24 +112,47 @@ Object.assign(window.SITE, {
    "Fermé"
   ]
  ],
- "stats": [
+ "formNote": "Vous pouvez aussi réserver directement sur Doctolib.",
+ "rating": "5,0",
+ "reviewCount": 13,
+ "reviews": [
+  {
+   "n": "Charlotte M.",
+   "d": "il y a un mois",
+   "t": "Ça faisait des semaines que j'avais mal au dos : au bout d'une seule séance, plus de douleur, j'ai enfin pu bien dormir. Super efficace et très sympa."
+  },
+  {
+   "n": "Deborah A.",
+   "d": "il y a un an",
+   "t": "Je suis allée le voir pour une douleur intercostale qui durait depuis quatre mois. En deux séances, ma douleur a complètement disparu. Merci pour votre professionnalisme et vos conseils."
+  },
+  {
+   "n": "Katy B.",
+   "d": "il y a 2 ans",
+   "t": "Excellent ostéopathe ! Il prend le temps, il est très efficace et explique tout ce qu'il fait et pourquoi. Je reviendrai, et ma fille aussi !"
+  }
+ ],
+ "reasons": [
   [
-   "5,0",
-   "note Google"
+   "Ostéopathe D.O.",
+   "Diplômé en ostéopathie."
   ],
   [
-   "13",
-   "avis patients"
+   "Des explications",
+   "Chaque geste est expliqué."
   ],
   [
-   "19h",
-   "le mercredi"
+   "Résultats rapides",
+   "Souvent soulagé en une à deux séances."
   ],
   [
    "Doctolib",
-   "réservation en ligne"
+   "Rendez-vous en ligne 24 h / 24."
   ]
  ],
+ "about": "Comprendre l'origine de la douleur, et vous expliquer chaque geste.",
+ "aboutText": "Edouard Rehm prend le temps d'échanger avant de traiter et explique ce qu'il fait et pourquoi. Ses patients le décrivent comme efficace dès les premières séances, et reviennent souvent en famille.",
+ "quote": "Prendre le temps, expliquer, soulager.",
  "services": [
   {
    "id": "adulte",
@@ -173,24 +189,6 @@ Object.assign(window.SITE, {
  ],
  "priceNote": "Séances remboursées en partie par la plupart des mutuelles. Vos tarifs réels s'affichent ici.",
  "priceNote2": "Facture remise à chaque séance pour votre mutuelle.",
- "reasons": [
-  [
-   "Ostéopathe D.O.",
-   "Diplômé en ostéopathie."
-  ],
-  [
-   "Des explications",
-   "Chaque geste est expliqué."
-  ],
-  [
-   "Résultats rapides",
-   "Souvent soulagé en une à deux séances."
-  ],
-  [
-   "Doctolib",
-   "Rendez-vous en ligne 24 h / 24."
-  ]
- ],
  "tags": [
   "Mal de dos",
   "Cervicales",
@@ -199,27 +197,29 @@ Object.assign(window.SITE, {
   "Stress",
   "Sportifs"
  ],
- "rating": "5,0",
- "reviewCount": 13,
- "reviews": [
-  {
-   "n": "Charlotte M.",
-   "d": "il y a un mois",
-   "t": "Ça faisait des semaines que j'avais mal au dos : au bout d'une seule séance, plus de douleur, j'ai enfin pu bien dormir. Super efficace et très sympa."
-  },
-  {
-   "n": "Deborah A.",
-   "d": "il y a un an",
-   "t": "Je suis allée le voir pour une douleur intercostale qui durait depuis quatre mois. En deux séances, ma douleur a complètement disparu. Merci pour votre professionnalisme et vos conseils."
-  },
-  {
-   "n": "Katy B.",
-   "d": "il y a 2 ans",
-   "t": "Excellent ostéopathe ! Il prend le temps, il est très efficace et explique tout ce qu'il fait et pourquoi. Je reviendrai, et ma fille aussi !"
-  }
+ "stats": [
+  [
+   "5,0",
+   "note Google"
+  ],
+  [
+   "13",
+   "avis patients"
+  ],
+  [
+   "19h",
+   "le mercredi"
+  ],
+  [
+   "Doctolib",
+   "réservation en ligne"
+  ]
  ],
- "zone": "Saint-Pons-la-Calm, Connaux, Bagnols-sur-Cèze, Gard rhodanien",
- "formNote": "Vous pouvez aussi réserver directement sur Doctolib.",
+ "short": "Rehm",
+ "trade": "Ostéopathe D.O.",
+ "tagline": "Soulager durablement, en prenant le temps d'expliquer",
+ "intro": "Ostéopathe D.O. à Saint-Pons-la-Calm, à côté de Connaux et de Bagnols-sur-Cèze. Mal de dos, douleurs intercostales, tensions : des séances efficaces et des explications claires. Rendez-vous sur Doctolib.",
+ "name": "Edouard Rehm",
  "urgent": "",
  "phoneHref": "tel:+33661123085",
  "mapsUrl": "https://www.google.com/maps/search/?api=1&query=7+impasse+du+Frigoulas%2C+30330+Saint-Pons-la-Calm",

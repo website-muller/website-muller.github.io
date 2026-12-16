@@ -76,18 +76,11 @@ window.SITE = {
 };
 
 Object.assign(window.SITE, {
- "name": "Elorri Bercetche",
- "short": "Bercetche",
- "trade": "Ostéopathe",
- "tagline": "L'ostéopathie au cœur de la Soule",
- "intro": "Cabinet d'ostéopathie boulevard Gambetta à Mauléon-Licharre. Dos, cervicales, faux mouvements : une approche globale du corps, avec stationnement devant le cabinet. Rendez-vous sur Doctolib.",
- "about": "Une approche globale, dans un cabinet où l'on se sent vite à l'aise.",
- "aboutText": "Agréée par l'Agence régionale de santé, Elorri Bercetche reçoit ses patients dans un cabinet facile d'accès, en plein Mauléon. L'ostéopathie s'intéresse au corps dans son ensemble : os, muscles, articulations et viscères.",
- "quote": "Le corps dans son ensemble.",
  "city": "Mauléon-Licharre",
  "address": "57 boulevard Gambetta, 64130 Mauléon-Licharre",
  "phone": "06 20 62 44 55",
  "email": "e.bercetche@hotmail.fr",
+ "zone": "Mauléon-Licharre, Soule, Pays basque intérieur",
  "doctolib": "https://www.doctolib.fr/osteopathe/mauleon-licharre/elorri-bercetche",
  "hours": [
   [
@@ -119,24 +112,42 @@ Object.assign(window.SITE, {
    "Fermé"
   ]
  ],
- "stats": [
+ "formNote": "Vous pouvez aussi réserver directement sur Doctolib.",
+ "rating": "4,9",
+ "reviewCount": 32,
+ "reviews": [
+  {
+   "n": "Patxi",
+   "d": "il y a 3 ans",
+   "t": "Très satisfait de ma séance d'ostéopathie. Elorri est très compétente et très sympathique. La prise de rendez-vous est facile et le cabinet est très bien placé avec du stationnement devant. Milesker !"
+  },
+  {
+   "n": "Lucie A.",
+   "d": "avis Google",
+   "t": "Elorri est très gentille, on s'y sent vite à l'aise. Je suis venue pour des douleurs au dos et aux cervicales : le résultat est très satisfaisant, je vous la conseille !"
+  }
+ ],
+ "reasons": [
   [
-   "4,9",
-   "note Google"
+   "Agréée ARS",
+   "Ostéopathe enregistrée au répertoire ADELI."
   ],
   [
-   "32",
-   "avis patients"
+   "Ouvert jusqu'à 20h",
+   "Du lundi au jeudi."
   ],
   [
-   "20h",
-   "derniers rendez-vous"
+   "Stationnement facile",
+   "Juste devant le cabinet."
   ],
   [
-   "Parking",
-   "devant le cabinet"
+   "Doctolib",
+   "Rendez-vous en ligne 24 h / 24."
   ]
  ],
+ "about": "Une approche globale, dans un cabinet où l'on se sent vite à l'aise.",
+ "aboutText": "Agréée par l'Agence régionale de santé, Elorri Bercetche reçoit ses patients dans un cabinet facile d'accès, en plein Mauléon. L'ostéopathie s'intéresse au corps dans son ensemble : os, muscles, articulations et viscères.",
+ "quote": "Le corps dans son ensemble.",
  "services": [
   {
    "id": "adulte",
@@ -173,24 +184,6 @@ Object.assign(window.SITE, {
  ],
  "priceNote": "Séances remboursées en partie par la plupart des mutuelles. Vos tarifs réels s'affichent ici.",
  "priceNote2": "Facture remise à chaque séance pour votre mutuelle.",
- "reasons": [
-  [
-   "Agréée ARS",
-   "Ostéopathe enregistrée au répertoire ADELI."
-  ],
-  [
-   "Ouvert jusqu'à 20h",
-   "Du lundi au jeudi."
-  ],
-  [
-   "Stationnement facile",
-   "Juste devant le cabinet."
-  ],
-  [
-   "Doctolib",
-   "Rendez-vous en ligne 24 h / 24."
-  ]
- ],
  "tags": [
   "Mal de dos",
   "Cervicales",
@@ -198,22 +191,29 @@ Object.assign(window.SITE, {
   "Tensions",
   "Sportifs"
  ],
- "rating": "4,9",
- "reviewCount": 32,
- "reviews": [
-  {
-   "n": "Patxi",
-   "d": "il y a 3 ans",
-   "t": "Très satisfait de ma séance d'ostéopathie. Elorri est très compétente et très sympathique. La prise de rendez-vous est facile et le cabinet est très bien placé avec du stationnement devant. Milesker !"
-  },
-  {
-   "n": "Lucie A.",
-   "d": "avis Google",
-   "t": "Elorri est très gentille, on s'y sent vite à l'aise. Je suis venue pour des douleurs au dos et aux cervicales : le résultat est très satisfaisant, je vous la conseille !"
-  }
+ "stats": [
+  [
+   "4,9",
+   "note Google"
+  ],
+  [
+   "32",
+   "avis patients"
+  ],
+  [
+   "20h",
+   "derniers rendez-vous"
+  ],
+  [
+   "Parking",
+   "devant le cabinet"
+  ]
  ],
- "zone": "Mauléon-Licharre, Soule, Pays basque intérieur",
- "formNote": "Vous pouvez aussi réserver directement sur Doctolib.",
+ "short": "Bercetche",
+ "trade": "Ostéopathe",
+ "tagline": "L'ostéopathie au cœur de la Soule",
+ "intro": "Cabinet d'ostéopathie boulevard Gambetta à Mauléon-Licharre. Dos, cervicales, faux mouvements : une approche globale du corps, avec stationnement devant le cabinet. Rendez-vous sur Doctolib.",
+ "name": "Elorri Bercetche",
  "urgent": "",
  "phoneHref": "tel:+33620624455",
  "mapsUrl": "https://www.google.com/maps/search/?api=1&query=57+boulevard+Gambetta%2C+64130+Maul%C3%A9on-Licharre",

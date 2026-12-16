@@ -76,26 +76,11 @@ window.SITE = {
 };
 
 Object.assign(window.SITE, {
- "name": "Migaud Peinture",
- "short": "Migaud",
- "trade": "Peinture, ravalement et isolation",
- "tagline": "Depuis 1965, la peinture et le ravalement autour de La Rochelle",
- "intro": "Peinture intérieure et extérieure, ravalement et traitement de façades, isolation thermique par l'extérieur et décoration. Du logement individuel à la copropriété, dans l'agglomération rochelaise.",
- "about": "Une entreprise familiale, née à Marans en 1965.",
- "aboutText": "Fondée à Marans en 1965, l'entreprise Migaud s'est installée à Lagord en 1987. Bertrand et Cécile Migaud accompagnent particuliers et copropriétés, pour des travaux partiels ou complets, avec un magasin de peinture sur place.",
- "quote": "Soixante ans de couleurs à La Rochelle.",
- "images": {
-  "hero": "img/a-bathroom.jpg",
-  "wide": "img/a-house.jpg",
-  "portrait": "img/a-portrait.jpg",
-  "alt": "img/a-tools.jpg",
-  "detail": "img/a-tools.jpg"
- },
  "city": "Lagord",
  "address": "1 rue Henri Bessemer, 17140 Lagord",
- "founded": 1965,
  "phone": "05 46 67 41 34",
  "email": "b.migaud@orange.fr",
+ "zone": "La Rochelle, Lagord, Puilboreau, Nieul-sur-Mer, Périgny, Aytré",
  "hours": [
   [
    "Lundi",
@@ -126,24 +111,49 @@ Object.assign(window.SITE, {
    "Fermé"
   ]
  ],
- "stats": [
+ "formTitle": "Demandez votre devis peinture",
+ "formNote": "Décrivez votre projet, on vous rappelle pour fixer une visite.",
+ "reviewCount": 0,
+ "steps": [
   [
-   "1965",
-   "année de création"
+   "Vous décrivez le projet",
+   "Par le formulaire ou par téléphone."
   ],
   [
-   "60",
-   "ans de savoir-faire"
+   "Visite et devis gratuit",
+   "On passe voir et on vous remet un devis détaillé."
   ],
   [
-   "Lagord",
-   "atelier et magasin"
+   "Chantier",
+   "Date fixée ensemble, chantier protégé et nettoyé."
   ],
   [
-   "Copropriétés",
-   "et particuliers"
+   "Réception",
+   "Contrôle final avec vous."
   ]
  ],
+ "reasons": [
+  [
+   "Depuis 1965",
+   "Une entreprise familiale."
+  ],
+  [
+   "Particuliers et copros",
+   "Travaux partiels ou complets."
+  ],
+  [
+   "Isolation par l'extérieur",
+   "Confort et économies d'énergie."
+  ],
+  [
+   "Magasin sur place",
+   "Peintures et conseils à Lagord."
+  ]
+ ],
+ "about": "Une entreprise familiale, née à Marans en 1965.",
+ "aboutText": "Fondée à Marans en 1965, l'entreprise Migaud s'est installée à Lagord en 1987. Bertrand et Cécile Migaud accompagnent particuliers et copropriétés, pour des travaux partiels ou complets, avec un magasin de peinture sur place.",
+ "quote": "Soixante ans de couleurs à La Rochelle.",
+ "founded": 1965,
  "services": [
   {
    "id": "peinture",
@@ -196,42 +206,6 @@ Object.assign(window.SITE, {
  ],
  "priceNote": "Chaque chantier est chiffré gratuitement après visite.",
  "priceNote2": "Devis gratuit et sans engagement.",
- "steps": [
-  [
-   "Vous décrivez le projet",
-   "Par le formulaire ou par téléphone."
-  ],
-  [
-   "Visite et devis gratuit",
-   "On passe voir et on vous remet un devis détaillé."
-  ],
-  [
-   "Chantier",
-   "Date fixée ensemble, chantier protégé et nettoyé."
-  ],
-  [
-   "Réception",
-   "Contrôle final avec vous."
-  ]
- ],
- "reasons": [
-  [
-   "Depuis 1965",
-   "Une entreprise familiale."
-  ],
-  [
-   "Particuliers et copros",
-   "Travaux partiels ou complets."
-  ],
-  [
-   "Isolation par l'extérieur",
-   "Confort et économies d'énergie."
-  ],
-  [
-   "Magasin sur place",
-   "Peintures et conseils à Lagord."
-  ]
- ],
  "tagsLabel": "Savoir-faire",
  "tags": [
   "Peinture",
@@ -240,10 +214,36 @@ Object.assign(window.SITE, {
   "Décoration",
   "Copropriétés"
  ],
- "reviewCount": 0,
- "zone": "La Rochelle, Lagord, Puilboreau, Nieul-sur-Mer, Périgny, Aytré",
- "formTitle": "Demandez votre devis peinture",
- "formNote": "Décrivez votre projet, on vous rappelle pour fixer une visite.",
+ "stats": [
+  [
+   "1965",
+   "année de création"
+  ],
+  [
+   "60",
+   "ans de savoir-faire"
+  ],
+  [
+   "Lagord",
+   "atelier et magasin"
+  ],
+  [
+   "Copropriétés",
+   "et particuliers"
+  ]
+ ],
+ "short": "Migaud",
+ "trade": "Peinture, ravalement et isolation",
+ "tagline": "Depuis 1965, la peinture et le ravalement autour de La Rochelle",
+ "intro": "Peinture intérieure et extérieure, ravalement et traitement de façades, isolation thermique par l'extérieur et décoration. Du logement individuel à la copropriété, dans l'agglomération rochelaise.",
+ "name": "Migaud Peinture",
+ "images": {
+  "hero": "img/a-bathroom.jpg",
+  "wide": "img/a-house.jpg",
+  "portrait": "img/a-portrait.jpg",
+  "alt": "img/a-tools.jpg",
+  "detail": "img/a-tools.jpg"
+ },
  "doctolib": "",
  "urgent": "",
  "rating": "",

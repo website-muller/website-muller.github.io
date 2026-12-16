@@ -76,18 +76,11 @@ window.SITE = {
 };
 
 Object.assign(window.SITE, {
- "name": "Garage Anthony",
- "short": "Anthony",
- "trade": "Mécanique et carrosserie · Réparateur agréé Citroën",
- "tagline": "Mécanique, carrosserie et entretien toutes marques à Strasbourg",
- "intro": "Réparateur agréé Citroën, le Garage Anthony entretient et répare toutes les marques rue du Markstein : mécanique, carrosserie, vente de véhicules et location.",
- "about": "Un accueil réactif, des réparations soignées.",
- "aboutText": "Monsieur Anthony et son équipe reçoivent les automobilistes strasbourgeois avec le même soin, qu'il s'agisse d'un rétroviseur à remplacer ou d'une réparation complète. Un accueil arrangeant et de bon conseil, souligné dans les avis.",
- "quote": "Travail soigné, équipe à l'écoute.",
  "city": "Strasbourg",
  "address": "35 rue du Markstein, 67100 Strasbourg",
  "phone": "03 88 34 01 87",
  "email": "garageanthony@wanadoo.fr",
+ "zone": "Strasbourg, Neudorf, Meinau, Illkirch, Eurométropole",
  "hours": [
   [
    "Lundi",
@@ -118,24 +111,65 @@ Object.assign(window.SITE, {
    "Fermé"
   ]
  ],
- "stats": [
+ "formNote": "Confirmation de votre créneau par téléphone.",
+ "rating": "4,3",
+ "reviewCount": 86,
+ "reviews": [
+  {
+   "n": "L. Q.",
+   "d": "il y a 2 semaines",
+   "t": "J'ai fait réparer mon rétroviseur dans ce garage et j'ai été satisfaite. La secrétaire à l'accueil comme Monsieur Anthony ont été professionnels : réactifs, arrangeants et de bon conseil."
+  },
+  {
+   "n": "Gaëlle P.",
+   "d": "il y a 10 mois",
+   "t": "J'ai fait réparer mon véhicule dans ce garage et tout a été parfait. Accueil chaleureux, travail soigné et équipe très professionnelle, gentille et à l'écoute."
+  },
+  {
+   "n": "Sait P.",
+   "d": "il y a un an",
+   "t": "Un garage au top ! Service rapide, efficace et de grande qualité. Pris en charge rapidement, réparations effectuées avec soin. Une adresse de confiance."
+  }
+ ],
+ "steps": [
   [
-   "4,3",
-   "note Google"
+   "Vous prenez rendez-vous",
+   "Par téléphone ou via le formulaire."
   ],
   [
-   "86",
-   "avis clients"
+   "Diagnostic",
+   "On examine le véhicule et on vous conseille."
   ],
   [
-   "Citroën",
-   "réparateur agréé"
+   "Vous validez",
+   "Devis accepté avant les travaux."
   ],
   [
-   "Toutes",
-   "marques entretenues"
+   "Vous récupérez la voiture",
+   "Facture détaillée, véhicule prêt à rouler."
   ]
  ],
+ "reasons": [
+  [
+   "Agréé Citroën",
+   "Le savoir-faire du réseau, toutes marques."
+  ],
+  [
+   "Accueil réactif",
+   "Un secrétariat arrangeant et de bon conseil."
+  ],
+  [
+   "Mécanique et carrosserie",
+   "Tout au même endroit."
+  ],
+  [
+   "Vente et location",
+   "Une solution pour chaque besoin."
+  ]
+ ],
+ "about": "Un accueil réactif, des réparations soignées.",
+ "aboutText": "Monsieur Anthony et son équipe reçoivent les automobilistes strasbourgeois avec le même soin, qu'il s'agisse d'un rétroviseur à remplacer ou d'une réparation complète. Un accueil arrangeant et de bon conseil, souligné dans les avis.",
+ "quote": "Travail soigné, équipe à l'écoute.",
  "services": [
   {
    "id": "vidange",
@@ -188,63 +222,29 @@ Object.assign(window.SITE, {
  ],
  "priceNote": "Exemple de présentation : vos tarifs réels s'affichent ici. Devis gratuit avant chaque intervention.",
  "priceNote2": "Devis gratuit avant toute intervention.",
- "steps": [
+ "stats": [
   [
-   "Vous prenez rendez-vous",
-   "Par téléphone ou via le formulaire."
+   "4,3",
+   "note Google"
   ],
   [
-   "Diagnostic",
-   "On examine le véhicule et on vous conseille."
+   "86",
+   "avis clients"
   ],
   [
-   "Vous validez",
-   "Devis accepté avant les travaux."
+   "Citroën",
+   "réparateur agréé"
   ],
   [
-   "Vous récupérez la voiture",
-   "Facture détaillée, véhicule prêt à rouler."
+   "Toutes",
+   "marques entretenues"
   ]
  ],
- "reasons": [
-  [
-   "Agréé Citroën",
-   "Le savoir-faire du réseau, toutes marques."
-  ],
-  [
-   "Accueil réactif",
-   "Un secrétariat arrangeant et de bon conseil."
-  ],
-  [
-   "Mécanique et carrosserie",
-   "Tout au même endroit."
-  ],
-  [
-   "Vente et location",
-   "Une solution pour chaque besoin."
-  ]
- ],
- "rating": "4,3",
- "reviewCount": 86,
- "reviews": [
-  {
-   "n": "L. Q.",
-   "d": "il y a 2 semaines",
-   "t": "J'ai fait réparer mon rétroviseur dans ce garage et j'ai été satisfaite. La secrétaire à l'accueil comme Monsieur Anthony ont été professionnels : réactifs, arrangeants et de bon conseil."
-  },
-  {
-   "n": "Gaëlle P.",
-   "d": "il y a 10 mois",
-   "t": "J'ai fait réparer mon véhicule dans ce garage et tout a été parfait. Accueil chaleureux, travail soigné et équipe très professionnelle, gentille et à l'écoute."
-  },
-  {
-   "n": "Sait P.",
-   "d": "il y a un an",
-   "t": "Un garage au top ! Service rapide, efficace et de grande qualité. Pris en charge rapidement, réparations effectuées avec soin. Une adresse de confiance."
-  }
- ],
- "zone": "Strasbourg, Neudorf, Meinau, Illkirch, Eurométropole",
- "formNote": "Confirmation de votre créneau par téléphone.",
+ "short": "Anthony",
+ "trade": "Mécanique et carrosserie · Réparateur agréé Citroën",
+ "tagline": "Mécanique, carrosserie et entretien toutes marques à Strasbourg",
+ "intro": "Réparateur agréé Citroën, le Garage Anthony entretient et répare toutes les marques rue du Markstein : mécanique, carrosserie, vente de véhicules et location.",
+ "name": "Garage Anthony",
  "doctolib": "",
  "urgent": "",
  "images": {
